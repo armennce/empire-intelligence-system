@@ -1,4 +1,4 @@
-# Star Wars Holocron — Scene Classifier & Lore Census 🌌
+# Empire Intelligence System - EIS 🌌
 
 > **Status:** Concept pivot & work in progress *(Migrating from a pure SQL census schema to a Python + Computer Vision pipeline)*
 
